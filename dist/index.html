@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- ✅ FINAL CSP FIX -->
+   <meta http-equiv="Content-Security-Policy" 
+content="
+  default-src * data: blob: 'unsafe-inline' 'unsafe-eval';
+  connect-src *;
+  script-src * 'unsafe-inline' 'unsafe-eval';
+  style-src * 'unsafe-inline';
+  img-src * data:;
+  media-src *;
+  frame-src *;
+">
+
+    <title>E-SkillSphere</title>
+    <script type="module" crossorigin src="/assets/index-zI6FYbzF.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-aerPGXAz.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
